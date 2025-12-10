@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main() {
+    int num, first, last, sum;
+
+    printf("Enter a 3-digit integer: ");
+    scanf("%d", &num);
+
+    last = num % 10;      
+    first = num / 100;     
+    sum = first + last;    
+
+    printf("Sum of the first and last digit = %d\n", sum);
+
+    return 0;
+}
